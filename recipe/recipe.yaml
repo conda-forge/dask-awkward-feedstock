@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: dask-awkward
-  version: "2026.2.1"
+  version: "2026.12.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/dask_awkward/dask_awkward-${{ version }}.tar.gz
-  sha256: 958e2eee6ba575bab3aecfb5c4f90fce9bbeaccb427b3740646844f0aa9b2610
+  sha256: 07a280ab31f062a3081496fd9a9d48db7da39d45d227d49dbeb013ec3c5b93b8
 
 build:
   number: 0
